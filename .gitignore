@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.vercel/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Zip archives (giữ lại source, không cần zip)
+*.zip
